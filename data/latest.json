@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-12-12T11:21:06.742512Z",
+  "as_of": "2026-12-13T09:14:27.501908Z",
   "base_currency": "USD",
   "totals": {
-    "USD": 42039.64,
-    "SGD": 54512.8,
-    "VND": 1092063728.28
+    "USD": 42084.39,
+    "SGD": 54570.83,
+    "VND": 1093226199.03
   },
   "pnl": {
     "base_currency": "USD",
     "total_cost": 55002.92,
-    "total_value": 42039.64,
-    "total_gain_loss": -12963.28,
-    "total_gain_loss_pct": -23.57
+    "total_value": 42084.39,
+    "total_gain_loss": -12918.53,
+    "total_gain_loss_pct": -23.49
   },
   "funds": [
     {
@@ -35,12 +35,12 @@
       "platform": "Crypto.com App",
       "fund": null,
       "quantity": 0.074389,
-      "price": 47747.0,
+      "price": 48219.0,
       "price_ccy": "USD",
-      "value_base": 3551.85,
+      "value_base": 3586.96,
       "cost_base": 3272.39,
-      "gain_loss": 279.47,
-      "gain_loss_pct": 8.54
+      "gain_loss": 314.58,
+      "gain_loss_pct": 9.61
     },
     {
       "ticker": "ethereum",
@@ -49,12 +49,12 @@
       "platform": "Crypto.com App",
       "fund": null,
       "quantity": 0.234,
-      "price": 1463.4,
+      "price": 1485.53,
       "price_ccy": "USD",
-      "value_base": 342.44,
+      "value_base": 347.61,
       "cost_base": 691.7,
-      "gain_loss": -349.26,
-      "gain_loss_pct": -50.49
+      "gain_loss": -344.08,
+      "gain_loss_pct": -49.74
     },
     {
       "ticker": "crypto-com-chain",
@@ -63,12 +63,12 @@
       "platform": "Crypto.com App",
       "fund": null,
       "quantity": 9793.24,
-      "price": 0.0339844,
+      "price": 0.03361421,
       "price_ccy": "USD",
-      "value_base": 332.82,
+      "value_base": 329.19,
       "cost_base": 3915.18,
-      "gain_loss": -3582.36,
-      "gain_loss_pct": -91.5
+      "gain_loss": -3585.99,
+      "gain_loss_pct": -91.59
     },
     {
       "ticker": "ORCL",
@@ -259,12 +259,12 @@
       "platform": "Kraken",
       "fund": null,
       "quantity": 11.96383,
-      "price": 57.99,
+      "price": 57.92,
       "price_ccy": "USD",
-      "value_base": 693.78,
+      "value_base": 692.95,
       "cost_base": 1601.12,
-      "gain_loss": -907.34,
-      "gain_loss_pct": -56.67
+      "gain_loss": -908.17,
+      "gain_loss_pct": -56.72
     },
     {
       "ticker": "polkadot",
@@ -273,12 +273,12 @@
       "platform": "Kraken",
       "fund": null,
       "quantity": 49.6025,
-      "price": 0.535221,
+      "price": 0.557028,
       "price_ccy": "USD",
-      "value_base": 26.55,
+      "value_base": 27.63,
       "cost_base": 1012.88,
-      "gain_loss": -986.33,
-      "gain_loss_pct": -97.38
+      "gain_loss": -985.25,
+      "gain_loss_pct": -97.27
     },
     {
       "ticker": "ripple",
@@ -287,12 +287,12 @@
       "platform": "Gemini",
       "fund": null,
       "quantity": 1149.6637,
-      "price": 0.78069,
+      "price": 0.787516,
       "price_ccy": "USD",
-      "value_base": 897.53,
+      "value_base": 905.38,
       "cost_base": 1835.28,
-      "gain_loss": -937.75,
-      "gain_loss_pct": -51.1
+      "gain_loss": -929.9,
+      "gain_loss_pct": -50.67
     },
     {
       "ticker": "CSPX.L",
