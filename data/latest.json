@@ -1,30 +1,30 @@
 {
-  "as_of": "2026-12-21T00:35:56.622223Z",
+  "as_of": "2026-12-22T02:49:14.441554Z",
   "base_currency": "USD",
   "totals": {
-    "USD": 42602.82,
-    "SGD": 55417.75,
-    "VND": 1109590446.9
+    "USD": 42652.82,
+    "SGD": 55515.21,
+    "VND": 1110892696.9
   },
   "pnl": {
     "base_currency": "USD",
-    "total_cost": 54896.45,
-    "total_value": 42602.82,
-    "total_gain_loss": -12293.63,
-    "total_gain_loss_pct": -22.39
+    "total_cost": 54876.78,
+    "total_value": 42652.82,
+    "total_gain_loss": -12223.96,
+    "total_gain_loss_pct": -22.28
   },
   "funds": [
     {
       "name": "Syfe Core Equity100",
-      "value": 25545.88,
-      "cost": 23985.24,
-      "gain_loss": 1560.64,
-      "gain_loss_pct": 6.51,
+      "value": 25806.67,
+      "cost": 23971.23,
+      "gain_loss": 1835.44,
+      "gain_loss_pct": 7.66,
       "holdings": 11
     }
   ],
   "fx": {
-    "USDSGD": 1.3007999658584595,
+    "USDSGD": 1.3015600442886353,
     "USDVND": 26045.0
   },
   "positions": [
@@ -35,12 +35,12 @@
       "platform": "Crypto.com App",
       "fund": null,
       "quantity": 0.074389,
-      "price": 46206.0,
+      "price": 45475.0,
       "price_ccy": "USD",
-      "value_base": 3437.22,
-      "cost_base": 3262.07,
-      "gain_loss": 175.15,
-      "gain_loss_pct": 5.37
+      "value_base": 3382.84,
+      "cost_base": 3260.17,
+      "gain_loss": 122.67,
+      "gain_loss_pct": 3.76
     },
     {
       "ticker": "ethereum",
@@ -49,12 +49,12 @@
       "platform": "Crypto.com App",
       "fund": null,
       "quantity": 0.234,
-      "price": 1531.17,
+      "price": 1503.39,
       "price_ccy": "USD",
-      "value_base": 358.29,
-      "cost_base": 689.52,
-      "gain_loss": -331.22,
-      "gain_loss_pct": -48.04
+      "value_base": 351.79,
+      "cost_base": 689.11,
+      "gain_loss": -337.32,
+      "gain_loss_pct": -48.95
     },
     {
       "ticker": "crypto-com-chain",
@@ -63,12 +63,12 @@
       "platform": "Crypto.com App",
       "fund": null,
       "quantity": 9793.24,
-      "price": 0.03320278,
+      "price": 0.03294826,
       "price_ccy": "USD",
-      "value_base": 325.16,
-      "cost_base": 3902.84,
-      "gain_loss": -3577.68,
-      "gain_loss_pct": -91.67
+      "value_base": 322.67,
+      "cost_base": 3900.56,
+      "gain_loss": -3577.89,
+      "gain_loss_pct": -91.73
     },
     {
       "ticker": "ORCL",
@@ -77,12 +77,12 @@
       "platform": "Syfe Trade",
       "fund": null,
       "quantity": 8.5,
-      "price": 120.45999908447266,
+      "price": 120.9800033569336,
       "price_ccy": "USD",
-      "value_base": 1023.91,
+      "value_base": 1028.33,
       "cost_base": 1565.28,
-      "gain_loss": -541.37,
-      "gain_loss_pct": -34.59
+      "gain_loss": -536.94,
+      "gain_loss_pct": -34.3
     },
     {
       "ticker": "MSTR",
@@ -91,12 +91,12 @@
       "platform": "Syfe Trade",
       "fund": null,
       "quantity": 10.0,
-      "price": 59.150001525878906,
+      "price": 57.97999954223633,
       "price_ccy": "USD",
-      "value_base": 591.5,
+      "value_base": 579.8,
       "cost_base": 1350.0,
-      "gain_loss": -758.5,
-      "gain_loss_pct": -56.19
+      "gain_loss": -770.2,
+      "gain_loss_pct": -57.05
     },
     {
       "ticker": "TMC",
@@ -105,12 +105,12 @@
       "platform": "Syfe Trade",
       "fund": null,
       "quantity": 200.0,
-      "price": 2.180000066757202,
+      "price": 2.009999990463257,
       "price_ccy": "USD",
-      "value_base": 436.0,
+      "value_base": 402.0,
       "cost_base": 1030.0,
-      "gain_loss": -594.0,
-      "gain_loss_pct": -57.67
+      "gain_loss": -628.0,
+      "gain_loss_pct": -60.97
     },
     {
       "ticker": "SPCX",
@@ -119,12 +119,12 @@
       "platform": "Syfe Trade",
       "fund": null,
       "quantity": 6.0,
-      "price": 154.0,
+      "price": 151.77000427246094,
       "price_ccy": "USD",
-      "value_base": 924.0,
+      "value_base": 910.62,
       "cost_base": 942.0,
-      "gain_loss": -18.0,
-      "gain_loss_pct": -1.91
+      "gain_loss": -31.38,
+      "gain_loss_pct": -3.33
     },
     {
       "ticker": "CEG",
@@ -133,12 +133,12 @@
       "platform": "Syfe Trade",
       "fund": null,
       "quantity": 4.0,
-      "price": 273.6700134277344,
+      "price": 280.7300109863281,
       "price_ccy": "USD",
-      "value_base": 1094.68,
+      "value_base": 1122.92,
       "cost_base": 1052.0,
-      "gain_loss": 42.68,
-      "gain_loss_pct": 4.06
+      "gain_loss": 70.92,
+      "gain_loss_pct": 6.74
     },
     {
       "ticker": "QBTS",
@@ -147,12 +147,12 @@
       "platform": "Syfe Trade",
       "fund": null,
       "quantity": 30.0,
-      "price": 10.420000076293945,
+      "price": 10.489999771118164,
       "price_ccy": "USD",
-      "value_base": 312.6,
+      "value_base": 314.7,
       "cost_base": 728.7,
-      "gain_loss": -416.1,
-      "gain_loss_pct": -57.1
+      "gain_loss": -414.0,
+      "gain_loss_pct": -56.81
     },
     {
       "ticker": "IONQ",
@@ -161,12 +161,12 @@
       "platform": "Syfe Trade",
       "fund": null,
       "quantity": 12.0,
-      "price": 36.720001220703125,
+      "price": 36.22999954223633,
       "price_ccy": "USD",
-      "value_base": 440.64,
+      "value_base": 434.76,
       "cost_base": 711.6,
-      "gain_loss": -270.96,
-      "gain_loss_pct": -38.08
+      "gain_loss": -276.84,
+      "gain_loss_pct": -38.9
     },
     {
       "ticker": "MUFG",
@@ -175,12 +175,12 @@
       "platform": "Syfe Trade",
       "fund": null,
       "quantity": 6.0,
-      "price": 18.709999084472656,
+      "price": 18.899999618530273,
       "price_ccy": "USD",
-      "value_base": 112.26,
+      "value_base": 113.4,
       "cost_base": 120.06,
-      "gain_loss": -7.8,
-      "gain_loss_pct": -6.5
+      "gain_loss": -6.66,
+      "gain_loss_pct": -5.55
     },
     {
       "ticker": "NNDM",
@@ -189,12 +189,12 @@
       "platform": "Syfe Trade",
       "fund": null,
       "quantity": 200.0,
-      "price": 1.1200000047683716,
+      "price": 1.1100000143051147,
       "price_ccy": "USD",
-      "value_base": 224.0,
+      "value_base": 222.0,
       "cost_base": 354.0,
-      "gain_loss": -130.0,
-      "gain_loss_pct": -36.72
+      "gain_loss": -132.0,
+      "gain_loss_pct": -37.29
     },
     {
       "ticker": "ORGN",
@@ -217,12 +217,12 @@
       "platform": "Syfe Trade",
       "fund": null,
       "quantity": 3.0365,
-      "price": 14.949999809265137,
+      "price": 14.920000076293945,
       "price_ccy": "USD",
-      "value_base": 45.4,
+      "value_base": 45.3,
       "cost_base": 61.52,
-      "gain_loss": -16.12,
-      "gain_loss_pct": -26.21
+      "gain_loss": -16.21,
+      "gain_loss_pct": -26.36
     },
     {
       "ticker": "VWO",
@@ -231,12 +231,12 @@
       "platform": "Syfe Trade",
       "fund": null,
       "quantity": 15.0,
-      "price": 52.63999938964844,
+      "price": 52.91999816894531,
       "price_ccy": "USD",
-      "value_base": 789.6,
+      "value_base": 793.8,
       "cost_base": 896.1,
-      "gain_loss": -106.5,
-      "gain_loss_pct": -11.88
+      "gain_loss": -102.3,
+      "gain_loss_pct": -11.42
     },
     {
       "ticker": "SLV",
@@ -245,12 +245,12 @@
       "platform": "Syfe Trade",
       "fund": null,
       "quantity": 138.0,
-      "price": 38.5099983215332,
+      "price": 37.900001525878906,
       "price_ccy": "USD",
-      "value_base": 5314.38,
+      "value_base": 5230.2,
       "cost_base": 9602.04,
-      "gain_loss": -4287.66,
-      "gain_loss_pct": -44.65
+      "gain_loss": -4371.84,
+      "gain_loss_pct": -45.53
     },
     {
       "ticker": "solana",
@@ -259,12 +259,12 @@
       "platform": "Kraken",
       "fund": null,
       "quantity": 11.96383,
-      "price": 59.17,
+      "price": 58.07,
       "price_ccy": "USD",
-      "value_base": 707.9,
+      "value_base": 694.74,
       "cost_base": 1601.12,
-      "gain_loss": -893.22,
-      "gain_loss_pct": -55.79
+      "gain_loss": -906.38,
+      "gain_loss_pct": -56.61
     },
     {
       "ticker": "polkadot",
@@ -273,12 +273,12 @@
       "platform": "Kraken",
       "fund": null,
       "quantity": 49.6025,
-      "price": 0.578404,
+      "price": 0.550087,
       "price_ccy": "USD",
-      "value_base": 28.69,
+      "value_base": 27.29,
       "cost_base": 1012.88,
-      "gain_loss": -984.19,
-      "gain_loss_pct": -97.17
+      "gain_loss": -985.6,
+      "gain_loss_pct": -97.31
     },
     {
       "ticker": "ripple",
@@ -287,12 +287,12 @@
       "platform": "Gemini",
       "fund": null,
       "quantity": 1149.6637,
-      "price": 0.774761,
+      "price": 0.755864,
       "price_ccy": "USD",
-      "value_base": 890.71,
-      "cost_base": 1829.49,
-      "gain_loss": -938.78,
-      "gain_loss_pct": -51.31
+      "value_base": 868.99,
+      "cost_base": 1828.42,
+      "gain_loss": -959.43,
+      "gain_loss_pct": -52.47
     },
     {
       "ticker": "CSPX.L",
@@ -301,9 +301,9 @@
       "platform": "Syfe Core Equity100",
       "fund": "Syfe Core Equity100",
       "quantity": 8.4,
-      "price": 774.3200073242188,
+      "price": 792.9099731445312,
       "price_ccy": "USD",
-      "value_base": 6504.29,
+      "value_base": 6660.44,
       "cost_base": null,
       "gain_loss": null,
       "gain_loss_pct": null
@@ -315,9 +315,9 @@
       "platform": "Syfe Core Equity100",
       "fund": "Syfe Core Equity100",
       "quantity": 55.19,
-      "price": 97.66000366210938,
+      "price": 98.62999725341797,
       "price_ccy": "USD",
-      "value_base": 5389.86,
+      "value_base": 5443.39,
       "cost_base": null,
       "gain_loss": null,
       "gain_loss_pct": null
@@ -329,9 +329,9 @@
       "platform": "Syfe Core Equity100",
       "fund": "Syfe Core Equity100",
       "quantity": 3.9,
-      "price": 677.9000244140625,
+      "price": 677.989990234375,
       "price_ccy": "USD",
-      "value_base": 2643.81,
+      "value_base": 2644.16,
       "cost_base": null,
       "gain_loss": null,
       "gain_loss_pct": null
@@ -343,9 +343,9 @@
       "platform": "Syfe Core Equity100",
       "fund": "Syfe Core Equity100",
       "quantity": 23.23,
-      "price": 118.37000274658203,
+      "price": 120.19999694824219,
       "price_ccy": "USD",
-      "value_base": 2749.74,
+      "value_base": 2792.25,
       "cost_base": null,
       "gain_loss": null,
       "gain_loss_pct": null
@@ -357,9 +357,9 @@
       "platform": "Syfe Core Equity100",
       "fund": "Syfe Core Equity100",
       "quantity": 64.59,
-      "price": 41.34000015258789,
+      "price": 41.45000076293945,
       "price_ccy": "USD",
-      "value_base": 2670.15,
+      "value_base": 2677.26,
       "cost_base": null,
       "gain_loss": null,
       "gain_loss_pct": null
@@ -371,9 +371,9 @@
       "platform": "Syfe Core Equity100",
       "fund": "Syfe Core Equity100",
       "quantity": 27.4,
-      "price": 47.83000183105469,
+      "price": 47.779998779296875,
       "price_ccy": "USD",
-      "value_base": 1310.54,
+      "value_base": 1309.17,
       "cost_base": null,
       "gain_loss": null,
       "gain_loss_pct": null
@@ -385,9 +385,9 @@
       "platform": "Syfe Core Equity100",
       "fund": "Syfe Core Equity100",
       "quantity": 22.15,
-      "price": 64.16000366210938,
+      "price": 64.38999938964844,
       "price_ccy": "USD",
-      "value_base": 1421.14,
+      "value_base": 1426.24,
       "cost_base": null,
       "gain_loss": null,
       "gain_loss_pct": null
@@ -399,9 +399,9 @@
       "platform": "Syfe Core Equity100",
       "fund": "Syfe Core Equity100",
       "quantity": 12.13,
-      "price": 112.87999725341797,
+      "price": 111.5199966430664,
       "price_ccy": "USD",
-      "value_base": 1369.23,
+      "value_base": 1352.74,
       "cost_base": null,
       "gain_loss": null,
       "gain_loss_pct": null
@@ -413,9 +413,9 @@
       "platform": "Syfe Core Equity100",
       "fund": "Syfe Core Equity100",
       "quantity": 21.48,
-      "price": 46.40999984741211,
+      "price": 46.7599983215332,
       "price_ccy": "USD",
-      "value_base": 996.89,
+      "value_base": 1004.4,
       "cost_base": null,
       "gain_loss": null,
       "gain_loss_pct": null
@@ -427,9 +427,9 @@
       "platform": "Syfe Core Equity100",
       "fund": "Syfe Core Equity100",
       "quantity": 17.42,
-      "price": 21.81999969482422,
+      "price": 22.190000534057617,
       "price_ccy": "USD",
-      "value_base": 380.1,
+      "value_base": 386.55,
       "cost_base": null,
       "gain_loss": null,
       "gain_loss_pct": null
@@ -443,7 +443,7 @@
       "quantity": 1.0,
       "price": 143.26,
       "price_ccy": "SGD",
-      "value_base": 110.13,
+      "value_base": 110.07,
       "cost_base": null,
       "gain_loss": null,
       "gain_loss_pct": null
